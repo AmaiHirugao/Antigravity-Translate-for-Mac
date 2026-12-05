@@ -1,0 +1,1586 @@
+[
+  {
+    "regex": "^Start Best-of-(\\d+)$",
+    "replacement": "Best-of-$1 を開始"
+  },
+  {
+    "regex": "^No MCP servers found for \"(.*)\"$",
+    "replacement": "「$1」に一致する MCP サーバーが見つかりません"
+  },
+  {
+    "regex": "^Permanently delete (.+) including (\\d+) conversations?\\.$",
+    "replacement": "$1（$2 件の会話を含む）を完全に削除します。"
+  },
+  {
+    "regex": "^(\\d+) selected$",
+    "replacement": "$1 件選択中"
+  },
+  {
+    "regex": "^(\\d+) plugins available\\.$",
+    "replacement": "$1 個のプラグインが利用可能です。"
+  },
+  {
+    "regex": "^(\\d+) resources$",
+    "replacement": "$1 件のリソース"
+  },
+  {
+    "regex": "^Work locally on (.+)$",
+    "replacement": "$1 でローカル作業"
+  },
+  {
+    "regex": "^Worktree from (.+?), and reuse (.+)$",
+    "replacement": "$1 からワークツリーを作成し、$2 を再利用"
+  },
+  {
+    "regex": "^(\\d+) on for this conversation$",
+    "replacement": "この会話で $1 件が有効"
+  },
+  {
+    "regex": "^(\\d+) on$",
+    "replacement": "$1 件が有効"
+  },
+  {
+    "regex": "^(\\d+) tool$",
+    "replacement": "$1 個のツール"
+  },
+  {
+    "regex": "^View archived in the sidebar\\s*\\((.*?)\\s*menu\\)\\.?$",
+    "replacement": "アーカイブ済みの会話はサイドバー（$1 メニュー）で確認できます。"
+  },
+  {
+    "regex": "^(\\d+)\\s+turns?$",
+    "replacement": "$1 ターン"
+  },
+  {
+    "regex": "^(?:Turn|turn)\\s+(\\d+)$",
+    "replacement": "ターン $1"
+  },
+  {
+    "regex": "^(\\d+)\\s+of\\s+(\\d+)$",
+    "replacement": "$1 / $2"
+  },
+  {
+    "regex": "^\\((\\d+)\\s+image\\s+attachments?\\)$",
+    "replacement": "(画像添付 $1 件)"
+  },
+  {
+    "regex": "^(\\d+)\\s+image\\s+attachments?$",
+    "replacement": "画像添付 $1 件"
+  },
+  {
+    "regex": "^\\((\\d+)\\s+attachments?\\)$",
+    "replacement": "(添付 $1 件)"
+  },
+  {
+    "regex": "^(\\d+)\\s+attachments?$",
+    "replacement": "添付 $1 件"
+  },
+  {
+    "regex": "^\\((\\d+)\\s+file\\s+attachments?\\)$",
+    "replacement": "(ファイル添付 $1 件)"
+  },
+  {
+    "regex": "^(\\d+)\\s+file\\s+attachments?$",
+    "replacement": "ファイル添付 $1 件"
+  },
+  {
+    "regex": "^Search shortcuts\\.{0,3}$",
+    "replacement": "ショートカットを検索..."
+  },
+  {
+    "regex": "^Background Commands\\s+(\\d+)\\s*>$",
+    "replacement": "バックグラウンドコマンド $1 >"
+  },
+  {
+    "regex": "^Background Commands\\s+(\\d+)$",
+    "replacement": "バックグラウンドコマンド $1"
+  },
+  {
+    "regex": "^Background Commands\\s*\\((\\d+)\\)$",
+    "replacement": "バックグラウンドコマンド ($1)"
+  },
+  {
+    "regex": "^Search tabs,\\s*files,\\s*(?:extensions,\\s*)?(?:plugins,\\s*)?subagents,\\s*artifacts,\\s*(?:commands|tasks)(?:\\.{0,3})?$",
+    "replacement": "タブ、ファイル、拡張機能、サブエージェント、アーティファクト、コマンドを検索..."
+  },
+  {
+    "regex": "^Thought\\s+for\\s+(\\d+)\\s*h\\s+(\\d+)\\s*m\\s+(\\d+(?:\\.\\d+)?)\\s*s$",
+    "replacement": "思考時間: $1時間$2分$3秒"
+  },
+  {
+    "regex": "^Thought\\s+for\\s+(\\d+)\\s*h\\s+(\\d+)\\s*m$",
+    "replacement": "思考時間: $1時間$2分"
+  },
+  {
+    "regex": "^Thought\\s+for\\s+(\\d+)\\s*h$",
+    "replacement": "思考時間: $1時間"
+  },
+  {
+    "regex": "^Thought\\s+for\\s+(\\d+)\\s*m\\s+(\\d+(?:\\.\\d+)?)\\s*s$",
+    "replacement": "思考時間: $1分$2秒"
+  },
+  {
+    "regex": "^Thought\\s+for\\s+(\\d+)\\s*m$",
+    "replacement": "思考時間: $1分"
+  },
+  {
+    "regex": "^Thought\\s+for\\s+(\\d+(?:\\.\\d+)?)\\s*s$",
+    "replacement": "思考時間: $1秒"
+  },
+  {
+    "regex": "^See all\\s*\\((\\d+)\\)$",
+    "replacement": "すべて表示 ($1)"
+  },
+  {
+    "regex": "^See all\\s+(\\d+)$",
+    "replacement": "すべて表示 ($1 件)"
+  },
+  {
+    "regex": "^\\((\\d+)\\s+subagents?\\)$",
+    "replacement": "(サブエージェント $1 件)"
+  },
+  {
+    "regex": "^(\\d+)\\s+subagents?$",
+    "replacement": "サブエージェント $1 件"
+  },
+  {
+    "regex": "^(\\d+)\\s+seconds?\\s+ago$",
+    "replacement": "$1 秒前"
+  },
+  {
+    "regex": "^(\\d+)\\s+minutes?\\s+ago$",
+    "replacement": "$1 分前"
+  },
+  {
+    "regex": "^(\\d+)\\s+hours?\\s+ago$",
+    "replacement": "$1 時間前"
+  },
+  {
+    "regex": "^(\\d+)\\s+days?\\s+ago$",
+    "replacement": "$1 日前"
+  },
+  {
+    "regex": "^(\\d+)\\s+weeks?\\s+ago$",
+    "replacement": "$1 週間前"
+  },
+  {
+    "regex": "^(\\d+)\\s+months?\\s+ago$",
+    "replacement": "$1 か月前"
+  },
+  {
+    "regex": "^(\\d+)\\s+years?\\s+ago$",
+    "replacement": "$1 年前"
+  },
+  {
+    "regex": "^(\\d+)[sS]\\s+ago$",
+    "replacement": "$1 秒前"
+  },
+  {
+    "regex": "^(\\d+)[mM]\\s+ago$",
+    "replacement": "$1 分前"
+  },
+  {
+    "regex": "^(\\d+)[hH]\\s+ago$",
+    "replacement": "$1 時間前"
+  },
+  {
+    "regex": "^(\\d+)[dD]\\s+ago$",
+    "replacement": "$1 日前"
+  },
+  {
+    "regex": "^(\\d{1,2}:\\d{2})\\s*\\/\\s*(\\d{1,2}:\\d{2})$",
+    "replacement": "$1 / $2"
+  },
+  {
+    "regex": "^(\\d{1,2}:\\d{2}:\\d{2})\\s*\\/\\s*(\\d{1,2}:\\d{2}:\\d{2})$",
+    "replacement": "$1 / $2"
+  },
+  {
+    "regex": "^(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\\s+(\\d{1,2})\\s*[-–—]\\s*(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\\s+(\\d{1,2})$",
+    "replacement": "$1 $2日 - $3 $4日"
+  },
+  {
+    "regex": "^(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\\s+(\\d{1,2})\\s*[-–—]\\s*(\\d{1,2})$",
+    "replacement": "$1 $2日 - $3日"
+  },
+  {
+    "regex": "^(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\\s+(\\d{1,2}),\\s*(\\d{4}),\\s*(\\d{1,2}:\\d{2}(?::\\d{2})?)\\s*(AM|PM)?$",
+    "replacement": "$3年 $1 $2日 $5 $4"
+  },
+  {
+    "regex": "^(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\\s+(\\d{1,2}),\\s*(\\d{1,2}:\\d{2}(?::\\d{2})?)\\s*(AM|PM)?$",
+    "replacement": "$1 $2日 $4 $3"
+  },
+  {
+    "regex": "^(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\\s+(\\d{1,2}),\\s*(\\d{4})$",
+    "replacement": "$3年 $1 $2日"
+  },
+  {
+    "regex": "^(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\\s+(\\d{1,2})$",
+    "replacement": "$1 $2日"
+  },
+  {
+    "regex": "\\bJan\\b(?=\\s+\\d+日)",
+    "replacement": "1月"
+  },
+  {
+    "regex": "\\bFeb\\b(?=\\s+\\d+日)",
+    "replacement": "2月"
+  },
+  {
+    "regex": "\\bMar\\b(?=\\s+\\d+日)",
+    "replacement": "3月"
+  },
+  {
+    "regex": "\\bApr\\b(?=\\s+\\d+日)",
+    "replacement": "4月"
+  },
+  {
+    "regex": "\\bMay\\b(?=\\s+\\d+日)",
+    "replacement": "5月"
+  },
+  {
+    "regex": "\\bJun\\b(?=\\s+\\d+日)",
+    "replacement": "6月"
+  },
+  {
+    "regex": "\\bJul\\b(?=\\s+\\d+日)",
+    "replacement": "7月"
+  },
+  {
+    "regex": "\\bAug\\b(?=\\s+\\d+日)",
+    "replacement": "8月"
+  },
+  {
+    "regex": "\\bSep\\b(?=\\s+\\d+日)",
+    "replacement": "9月"
+  },
+  {
+    "regex": "\\bOct\\b(?=\\s+\\d+日)",
+    "replacement": "10月"
+  },
+  {
+    "regex": "\\bNov\\b(?=\\s+\\d+日)",
+    "replacement": "11月"
+  },
+  {
+    "regex": "\\bDec\\b(?=\\s+\\d+日)",
+    "replacement": "12月"
+  },
+  {
+    "regex": "\\bAM\\b(?=\\s+\\d{1,2}:\\d{2})",
+    "replacement": "午前"
+  },
+  {
+    "regex": "\\bPM\\b(?=\\s+\\d{1,2}:\\d{2})",
+    "replacement": "午後"
+  },
+  {
+    "regex": "(?<=\\d{1,2}:\\d{2}(?::\\d{2})?\\s*)AM\\b",
+    "replacement": "午前"
+  },
+  {
+    "regex": "(?<=\\d{1,2}:\\d{2}(?::\\d{2})?\\s*)PM\\b",
+    "replacement": "午後"
+  },
+  {
+    "regex": "^([\\d\\.]+)% of the customization budget is available\\.$",
+    "replacement": "カスタマイズ予算の $1% が利用可能です。"
+  },
+  {
+    "regex": "^Show (\\d+) breakdowns?$",
+    "replacement": "$1 件の内訳を表示"
+  },
+  {
+    "regex": "^Hide (\\d+) breakdowns?$",
+    "replacement": "$1 件の内訳を非表示"
+  },
+  {
+    "regex": "^You have used some of your weekly limit, it will fully refresh in (.+)\\.$",
+    "replacement": "週間上限の一部を使用しました。$1 後に完全にリセットされます。"
+  },
+  {
+    "regex": "^You have used some of your 5 hour limit, it will fully refresh in (.+)\\.$",
+    "replacement": "5 時間上限の一部を使用しました。$1 後に完全にリセットされます。"
+  },
+  {
+    "regex": "^You have hit your 5-hour limit, so the weekly limit does not currently apply\\. Your 5-hour limit will refresh in (.+)\\.$",
+    "replacement": "5 時間上限に達したため、現在週間上限は適用されません。5 時間上限は $1 後にリセットされます。"
+  },
+  {
+    "regex": "^You have hit your 5-hour limit, it will refresh in (.+)\\. If on a supported paid plan, you can use AI credits in the interim\\.$",
+    "replacement": "5 時間上限に達しました。$1 後にリセットされます。対応する有料プランをご利用の場合は、その間 AI クレジットを使用できます。"
+  },
+  {
+    "regex": "(\\d+) days?, (\\d+) hours?",
+    "replacement": "$1 日 $2 時間"
+  },
+  {
+    "regex": "(\\d+) hours?, (\\d+) minutes?",
+    "replacement": "$1 時間 $2 分"
+  },
+  {
+    "regex": "(\\d+) days?",
+    "replacement": "$1 日"
+  },
+  {
+    "regex": "(\\d+) hours?",
+    "replacement": "$1 時間"
+  },
+  {
+    "regex": "(\\d+) minutes?",
+    "replacement": "$1 分"
+  },
+  {
+    "regex": "^(\\d+) files? changed$",
+    "replacement": "$1 個のファイルを変更"
+  },
+  {
+    "regex": "^(\\d+) insertions?\\(\\+\\)$",
+    "replacement": "$1 行を追加 (+)"
+  },
+  {
+    "regex": "^(\\d+) deletions?\\(-\\)$",
+    "replacement": "$1 行を削除 (-)"
+  },
+  {
+    "regex": "^Step (\\d+) of (\\d+)$",
+    "replacement": "ステップ $1 / $2"
+  },
+  {
+    "regex": "^Task (\\d+) running$",
+    "replacement": "タスク $1 を実行中"
+  },
+  {
+    "regex": "^Saved at (\\d{1,2}:\\d{2}(?::\\d{2})?)$",
+    "replacement": "$1 に保存済み"
+  },
+  {
+    "regex": "^(\\d+) active subagents?$",
+    "replacement": "$1 件のアクティブなサブエージェント"
+  },
+  {
+    "regex": "^Created (\\d+) files?$",
+    "replacement": "$1 個のファイルを作成"
+  },
+  {
+    "regex": "^Modified (\\d+) files?$",
+    "replacement": "$1 個のファイルを変更"
+  },
+  {
+    "regex": "^Thinking for (\\d+)s$",
+    "replacement": "思考時間: $1秒"
+  },
+  {
+    "regex": "^Stopped after (\\d+) steps?$",
+    "replacement": "$1 ステップ後に停止"
+  },
+  {
+    "regex": "Scan the code to open this device in\\s*",
+    "replacement": "コードをスキャンしてこのデバイスで開く: "
+  },
+  {
+    "regex": "to browse the store, or add a custom server via the MCP config\\.?",
+    "replacement": "ストアを閲覧するか、MCP 設定からカスタムサーバーを追加してください。"
+  },
+  {
+    "regex": "^(\\d+(?:\\.\\d+)?)% of the customization budget is available\\.?$",
+    "replacement": "カスタマイズ予算の $1% が利用可能です。"
+  },
+  {
+    "regex": "了解更多关于\\s*Inherit General",
+    "replacement": "「一般設定を継承」について詳しく見る"
+  },
+  {
+    "regex": "Also includes global settings when working in this project\\.?",
+    "replacement": "このプロジェクトでの作業時はグローバル設定も含まれます。"
+  },
+  {
+    "regex": "\\bInherit General\\b",
+    "replacement": "一般設定を継承"
+  },
+  {
+    "regex": "It requires\\s+([a-zA-Z0-9\\s]+?)\\s+to be installed\\.?",
+    "replacement": "動作には $1 のインストールが必要です。"
+  },
+  {
+    "regex": "(\\d+(?:\\.\\d+)?)% of the customization budget is available",
+    "replacement": "カスタマイズ予算の $1% が利用可能"
+  },
+  {
+    "regex": "Configure (?:the )?browser subagent\\s*\\.?",
+    "replacement": "ブラウザサブエージェントを設定します。"
+  },
+  {
+    "regex": "(\\d+(?:\\.\\d+)?)% of the customization budget is available\\.?",
+    "replacement": "カスタマイズ予算の $1% が利用可能です。"
+  },
+  {
+    "regex": "(?:^|\\s*)of the customization budget is available\\.?",
+    "replacement": " のカスタマイズ予算が利用可能です。"
+  },
+  {
+    "regex": "Manage project folders,\\s*agent settings,?\\s*and permissions\\.?",
+    "replacement": "プロジェクトフォルダ、エージェント設定、および権限を管理します。"
+  },
+  {
+    "regex": "No folders added yet\\.?",
+    "replacement": "まだフォルダが追加されていません。"
+  },
+  {
+    "regex": "^\\+\\s*Add Folder$",
+    "replacement": "+ フォルダを追加"
+  },
+  {
+    "regex": "You have used some of your 5-?hour limit,?\\s*it will fully refresh in (.*?)\\.?$",
+    "replacement": "5 時間上限の一部を使用しました。$1 後に完全にリセットされます。"
+  },
+  {
+    "regex": "You have used some of your weekly limit,?\\s*it will fully refresh in (.*?)\\.?$",
+    "replacement": "週間上限の一部を使用しました。$1 後に完全にリセットされます。"
+  },
+  {
+    "regex": "You have hit your 5-?hour limit,?\\s*it will refresh in (.*?)\\.?$",
+    "replacement": "5 時間上限に達しました。$1 後にリセットされます。"
+  },
+  {
+    "regex": "You have hit your weekly limit,?\\s*it will refresh in (.*?)\\.?$",
+    "replacement": "週間上限に達しました。$1 後にリセットされます。"
+  },
+  {
+    "regex": "^Permanently delete (.*?)\\.?$",
+    "replacement": "$1 を完全に削除します。"
+  },
+  {
+    "regex": "配置浏览器子智能体[。.]\\s*It requires",
+    "replacement": "ブラウザサブエージェントを設定します。インストールが必要:"
+  },
+  {
+    "regex": "Configure (?:the )?browser subagent[。.]\\s*It requires",
+    "replacement": "ブラウザサブエージェントを設定します。インストールが必要:"
+  },
+  {
+    "regex": "\\bIt requires\\b",
+    "replacement": "インストールが必要:"
+  },
+  {
+    "regex": "^快捷键\\s*for quick navigation and control\\.?$",
+    "replacement": "ショートカット（素早いナビゲーションと操作用）。"
+  },
+  {
+    "regex": "^(?:Shortcuts\\s+)?for quick navigation and control\\.?$",
+    "replacement": "素早いナビゲーションと操作用。"
+  },
+  {
+    "regex": "^(?:LAYOUT|Layout)\\s+CONTROLS$",
+    "replacement": "レイアウト操作"
+  },
+  {
+    "regex": "Attach (?:a )?screenshot(?:s)?\\s*\\(optional\\)",
+    "replacement": "スクリーンショットを添付（任意）"
+  },
+  {
+    "regex": "Please list the steps to reproduce the issue\\.?",
+    "replacement": "問題を再現する手順を記載してください…"
+  },
+  {
+    "regex": "Describe the bug you encountered\\.{0,3}",
+    "replacement": "発生したバグの詳細を記述してください…"
+  },
+  {
+    "regex": "^(?:Steps\\s+to\\s+[Rr]eproduce|STEPS\\s+TO\\s+REPRODUCE)\\b",
+    "replacement": "再現手順"
+  },
+  {
+    "regex": "^(Enter|Alt\\+Enter|Shift\\+Enter|Ctrl\\+Enter|Cmd\\+Enter)\\s+Queues after the turn$",
+    "replacement": "$1 ターン終了後にキューに追加"
+  },
+  {
+    "regex": "^(Enter|Alt\\+Enter|Shift\\+Enter|Ctrl\\+Enter|Cmd\\+Enter)\\s+Sends immediately$",
+    "replacement": "$1 即時送信"
+  },
+  {
+    "regex": "^(Enter|Alt\\+Enter|Shift\\+Enter|Ctrl\\+Enter|Cmd\\+Enter)\\s+On empty prompt,\\s*sends next in queue$",
+    "replacement": "$1 プロンプトが空の場合、キュー内の次のメッセージを送信"
+  },
+  {
+    "regex": "^On empty prompt,\\s*sends next in queue$",
+    "replacement": "プロンプトが空の場合、キュー内の次のメッセージを送信"
+  },
+  {
+    "regex": "^Queues after the turn$",
+    "replacement": "ターン終了後にキューに追加"
+  },
+  {
+    "regex": "^Sends immediately$",
+    "replacement": "即時送信"
+  },
+  {
+    "regex": "^Models\\s+within\\s+this\\s+group:?\\s*(.*)$",
+    "replacement": "このグループ内のモデル: $1"
+  },
+  {
+    "regex": "^Inherits\\s+your\\s+General\\s+settings\\s*在此项目中工作时[。.]?$",
+    "replacement": "このプロジェクトでの作業時は「一般」設定を継承します。"
+  },
+  {
+    "regex": "^Inherits\\s+(?:your\\s+)?(?:General|default)\\s+settings[。.]?$",
+    "replacement": "「一般」設定を継承します。"
+  },
+  {
+    "regex": "\\bInherits\\s+your\\s+General\\s+settings\\b",
+    "replacement": "「一般」設定を継承"
+  },
+  {
+    "regex": "^Your\\s+quota\\s+for\\s+this\\s+model\\s+is\\s+running\\s+low\\.?",
+    "replacement": "このモデルのクォータ残量が少なくなっています。"
+  },
+  {
+    "regex": "^Your\\s+quota\\s+for\\s+this\\s+model\\s+has\\s+run\\s+out\\.?",
+    "replacement": "このモデルのクォータ上限に達しました。"
+  },
+  {
+    "regex": "^View\\s+Usage\\b",
+    "replacement": "使用状況を表示"
+  },
+  {
+    "regex": "\\bSends\\s+after\\s+agent\\s+finishes\\s+working\\b",
+    "replacement": "エージェントの作業完了後に送信"
+  },
+  {
+    "regex": "^Sends\\s+after\\s+agent\\s+finishes\\s+working[。.]?$",
+    "replacement": "エージェントの作業完了後に送信"
+  },
+  {
+    "regex": "^Send\\s+Now$",
+    "replacement": "今すぐ送信"
+  },
+  {
+    "regex": "^Select\\s+Project(\\s+(?:Ctrl|Cmd|Alt|Shift)\\+[\\w;:,\\/\\+\\-]+)?$",
+    "replacement": "プロジェクトを選択$1"
+  },
+  {
+    "regex": "^Select\\s+Model(\\s+(?:Ctrl|Cmd|Alt|Shift)\\+[\\w;:,\\/\\+\\-]+)?$",
+    "replacement": "モデルを選択$1"
+  },
+  {
+    "regex": "^No\\s+Project$",
+    "replacement": "プロジェクトなし"
+  },
+  {
+    "regex": "^Quick\\s+Start$",
+    "replacement": "クイックスタート"
+  },
+  {
+    "regex": "^Copy\\s+项目名称$",
+    "replacement": "プロジェクト名をコピー"
+  },
+  {
+    "regex": "^Copy\\s+Project\\s+Name$",
+    "replacement": "プロジェクト名をコピー"
+  },
+  {
+    "regex": "^Cancel\\s*\\(((?:Ctrl|Cmd|Alt|Shift)\\+[\\w\\+\\-]+)\\)$",
+    "replacement": "キャンセル ($1)"
+  },
+  {
+    "regex": "^Pin$",
+    "replacement": "ピン留め"
+  },
+  {
+    "regex": "^Unpin$",
+    "replacement": "ピン留めを解除"
+  },
+  {
+    "regex": "^Good\\s+response$",
+    "replacement": "良い回答"
+  },
+  {
+    "regex": "^Bad\\s+response$",
+    "replacement": "悪い回答"
+  },
+  {
+    "regex": "^Mark\\s+Unread$",
+    "replacement": "未読にする"
+  },
+  {
+    "regex": "^Mark\\s+Read$",
+    "replacement": "既読にする"
+  },
+  {
+    "regex": "^Copy\\s+Command$",
+    "replacement": "コマンドをコピー"
+  },
+  {
+    "regex": "^(\\d+)\\s+tasks?\\s+running$",
+    "replacement": "$1 件のタスクを実行中"
+  },
+  {
+    "regex": "^Ran\\s+(.*)$",
+    "replacement": "$1 を実行"
+  },
+  {
+    "regex": "^Explored\\s+(\\d+)\\s+files?$",
+    "replacement": "$1 個のファイルを探索済み"
+  },
+  {
+    "regex": "^Explored\\s+(.*)$",
+    "replacement": "$1 を探索済み"
+  },
+  {
+    "regex": "^Edited\\s+(.*)$",
+    "replacement": "$1 を編集済み"
+  },
+  {
+    "regex": "^Viewed\\s+(.*)$",
+    "replacement": "$1 を閲覧済み"
+  },
+  {
+    "regex": "^Ran\\s+(\\d+)\\s+commands?$",
+    "replacement": "$1 個のコマンドを実行済み"
+  },
+  {
+    "regex": "^Explored\\s+(\\d+)\\s+tasks?$",
+    "replacement": "$1 件のタスクを確認済み"
+  },
+  {
+    "regex": "^Timed\\s+(\\d+)\\s+seconds?$",
+    "replacement": "$1 秒経過"
+  },
+  {
+    "regex": "^Timed\\s+(\\d+)\\s+minutes?$",
+    "replacement": "$1 分経過"
+  },
+  {
+    "regex": "(:?\\s*)Timer has expired$",
+    "replacement": "$1タイマーが終了しました"
+  },
+  {
+    "regex": "(\\s+)finished$",
+    "replacement": "$1が完了しました"
+  },
+  {
+    "regex": "^Outside\\s+of\\s+Project$",
+    "replacement": "プロジェクト外"
+  },
+  {
+    "regex": "^Inside\\s+of\\s+Project$",
+    "replacement": "プロジェクト内"
+  },
+  {
+    "regex": "^Updated\\s+(.*)$",
+    "replacement": "更新: $1"
+  },
+  {
+    "regex": "^Created\\s+(?!worker\\b)(.*)$",
+    "replacement": "作成: $1"
+  },
+  {
+    "regex": "继承您的“通用”设置\\s+when working in this project\\.?",
+    "replacement": "このプロジェクトでの作業時は「一般」設定を継承します。"
+  },
+  {
+    "regex": "Inherits\\s+your\\s+[“\\\"]?General[”\\\"]?\\s+settings\\s+when working in this project\\.?",
+    "replacement": "このプロジェクトでの作業時は「一般」設定を継承します。"
+  },
+  {
+    "regex": "\\bwhen working in this project\\.?",
+    "replacement": "このプロジェクトでの作業時。"
+  },
+  {
+    "regex": "^Tool\\s+Permissions$",
+    "replacement": "ツール権限"
+  },
+  {
+    "regex": "^Controls\\s+the\\s+actions\\s+the\\s+agent\\s+can\\s+take[。.]?$",
+    "replacement": "エージェントが実行できる操作を制御します。"
+  },
+  {
+    "regex": "^Whether\\s+the\\s+agent\\s+asks\\s+you\\s+to\\s+review\\s+its\\s+documents[。.]?$",
+    "replacement": "エージェントがドキュメントを作成した際にレビューを要求するかどうか。"
+  },
+  {
+    "regex": "^Browser\\s+settings\\s+have\\s+moved$",
+    "replacement": "ブラウザ設定は移動しました"
+  },
+  {
+    "regex": "Browser\\s+settings\\s+have\\s+moved\\s+to\\s+the\\s+Browser\\s+section\\s+of\\s+General\\s+settings\\.?",
+    "replacement": "ブラウザ設定は「一般」設定の「ブラウザ」セクションに移動しました。"
+  },
+  {
+    "regex": "^Go\\s+to\\s+General\\s+settings$",
+    "replacement": "一般設定へ移動"
+  },
+  {
+    "regex": "^Worked\\s+for\\s+(\\d+)\\s*h\\s+(\\d+)\\s*m\\s+(\\d+(?:\\.\\d+)?)\\s*s$",
+    "replacement": "稼働時間: $1時間$2分$3秒"
+  },
+  {
+    "regex": "^Worked\\s+for\\s+(\\d+)\\s*h\\s+(\\d+)\\s*m$",
+    "replacement": "稼働時間: $1時間$2分"
+  },
+  {
+    "regex": "^Worked\\s+for\\s+(\\d+)\\s*h$",
+    "replacement": "稼働時間: $1時間"
+  },
+  {
+    "regex": "^Worked\\s+for\\s+(\\d+)\\s*m\\s+(\\d+(?:\\.\\d+)?)\\s*s$",
+    "replacement": "稼働時間: $1分$2秒"
+  },
+  {
+    "regex": "^Worked\\s+for\\s+(\\d+)\\s*m$",
+    "replacement": "稼働時間: $1分"
+  },
+  {
+    "regex": "^Worked\\s+for\\s+(\\d+(?:\\.\\d+)?)\\s*s$",
+    "replacement": "稼働時間: $1秒"
+  },
+  {
+    "regex": "^Stopped\\s+after\\s+(\\d+)\\s*h\\s+(\\d+)\\s*m\\s+(\\d+(?:\\.\\d+)?)\\s*s$",
+    "replacement": "$1時間$2分$3秒後に停止"
+  },
+  {
+    "regex": "^Stopped\\s+after\\s+(\\d+)\\s*h\\s+(\\d+)\\s*m$",
+    "replacement": "$1時間$2分後に停止"
+  },
+  {
+    "regex": "^Stopped\\s+after\\s+(\\d+)\\s*h$",
+    "replacement": "$1時間後に停止"
+  },
+  {
+    "regex": "^Stopped\\s+after\\s+(\\d+)\\s*m\\s+(\\d+(?:\\.\\d+)?)\\s*s$",
+    "replacement": "$1分$2秒後に停止"
+  },
+  {
+    "regex": "^Stopped\\s+after\\s+(\\d+)\\s*m$",
+    "replacement": "$1分後に停止"
+  },
+  {
+    "regex": "^Stopped\\s+after\\s+(\\d+(?:\\.\\d+)?)\\s*s$",
+    "replacement": "$1秒後に停止"
+  },
+  {
+    "regex": "^Message\\s+from\\s+(.+)$",
+    "replacement": "$1 からのメッセージ"
+  },
+  {
+    "regex": "^Executing\\s+task:\\s+(.+)$",
+    "replacement": "タスクを実行中: $1"
+  },
+  {
+    "regex": "^Record Audio(\\s+Ctrl\\+[A-Za-z])$",
+    "replacement": "音声を録音$1"
+  },
+  {
+    "regex": "^Create\\s+(?:New\\s+)?Project$",
+    "replacement": "プロジェクトを作成"
+  },
+  {
+    "regex": "^New Terminal(\\s+Ctrl\\+Shift\\+.*?)$",
+    "replacement": "新しいターミナル$1"
+  },
+  {
+    "regex": "^Add Terminal(\\s+Ctrl\\+Shift\\+.*?)$",
+    "replacement": "ターミナルを追加$1"
+  },
+  {
+    "regex": "^Add Context(\\s+.*)$",
+    "replacement": "コンテキストを追加$1"
+  },
+  {
+    "regex": "^(\\d+)\\s+agents?\\s+running$",
+    "replacement": "$1 件のエージェントが実行中"
+  },
+  {
+    "regex": "Remote Control,\\s*or\\s*",
+    "replacement": "リモートコントロール、または "
+  },
+  {
+    "regex": "^(?:继承您的全局权限|Inherits\\s+your\\s+(?:Global\\s+Permissions|global\\s+permissions))[\\s,，]*(?:when\\s+working\\s+in\\s+this\\s+project|在此项目中工作时)[。.]?$",
+    "replacement": "このプロジェクトでの作業時はグローバル権限を継承します。"
+  },
+  {
+    "regex": "^Inherits\\s+your\\s+(?:Global\\s+Permissions|global\\s+permissions)[。.]?$",
+    "replacement": "グローバル権限を継承します。"
+  },
+  {
+    "regex": "\\b(?:Inherits\\s+your|继承您的)[\\s,，]*(?:Global\\s+Permissions|global\\s+permissions|全局权限)[\\s,，]*(?:when\\s+working\\s+in\\s+this\\s+project|在此项目中工作时)[。.]?",
+    "replacement": "このプロジェクトでの作業時はグローバル権限を継承します。"
+  },
+  {
+    "regex": "^(?:Also\\s+includes|也包含)[\\s,，]*(?:Global\\s+Permissions|global\\s+permissions|全局权限)[\\s,，]*(?:when\\s+working\\s+in\\s+this\\s+project|在此项目中工作时)[。.]?\\s*(?:Learn\\s+more|了解更多)[。.]?$",
+    "replacement": "このプロジェクトでの作業時はグローバル権限も含まれます。詳細を見る。"
+  },
+  {
+    "regex": "^(?:Also\\s+includes|也包含)[\\s,，]*(?:Global\\s+Permissions|global\\s+permissions|全局权限)[\\s,，]*(?:when\\s+working\\s+in\\s+this\\s+project|在此项目中工作时)[。.]?$",
+    "replacement": "このプロジェクトでの作業時はグローバル権限も含まれます。"
+  },
+  {
+    "regex": "\\b(?:Also\\s+includes|也包含)[\\s,，]*(?:Global\\s+Permissions|global\\s+permissions|全局权限)[\\s,，]*(?:when\\s+working\\s+in\\s+this\\s+project|在此项目中工作时)[。.]?",
+    "replacement": "このプロジェクトでの作業時はグローバル権限も含まれます。"
+  },
+  {
+    "regex": "^[Rr]esets?\\s+in\\s+(\\d+)\\s*(?:d|days?)[,\\s]+(\\d+)\\s*(?:h|hours?)[,\\s]+(\\d+)\\s*(?:m|mins?|minutes?)[。.]?$",
+    "replacement": "$1 日 $2 時間 $3 分後にリセット"
+  },
+  {
+    "regex": "^[Rr]esets?\\s+in\\s+(\\d+)\\s*(?:d|days?)[,\\s]+(\\d+)\\s*(?:h|hours?)[。.]?$",
+    "replacement": "$1 日 $2 時間後にリセット"
+  },
+  {
+    "regex": "^[Rr]esets?\\s+in\\s+(\\d+)\\s*(?:h|hours?)[,\\s]+(\\d+)\\s*(?:m|mins?|minutes?)[。.]?$",
+    "replacement": "$1 時間 $2 分後にリセット"
+  },
+  {
+    "regex": "^[Rr]esets?\\s+in\\s+(\\d+)\\s*(?:m|mins?|minutes?)[,\\s]+(\\d+)\\s*(?:s|secs?|seconds?)[。.]?$",
+    "replacement": "$1 分 $2 秒後にリセット"
+  },
+  {
+    "regex": "^[Rr]esets?\\s+in\\s+(\\d+)\\s*(?:d|days?)[。.]?$",
+    "replacement": "$1 日後にリセット"
+  },
+  {
+    "regex": "^[Rr]esets?\\s+in\\s+(\\d+)\\s*(?:h|hours?)[。.]?$",
+    "replacement": "$1 時間後にリセット"
+  },
+  {
+    "regex": "^[Rr]esets?\\s+in\\s+(\\d+)\\s*(?:m|mins?|minutes?)[。.]?$",
+    "replacement": "$1 分後にリセット"
+  },
+  {
+    "regex": "^[Rr]esets?\\s+in\\s+(\\d+)\\s*(?:s|secs?|seconds?)[。.]?$",
+    "replacement": "$1 秒後にリセット"
+  },
+  {
+    "regex": "^[Rr]esets?\\s+in\\s+less\\s+than\\s+a\\s+minute[。.]?$",
+    "replacement": "1 分以内にリセット"
+  },
+  {
+    "regex": "^[Rr]esets?\\s+in\\s+a\\s+few\\s+seconds[。.]?$",
+    "replacement": "数秒後にリセット"
+  },
+  {
+    "regex": "^[Rr]esets?\\s+soon[。.]?$",
+    "replacement": "まもなくリセット"
+  },
+  {
+    "regex": "\\b[Rr]esets?\\s+in\\s+(\\d+)\\s*(?:d|days?)[,\\s]+(\\d+)\\s*(?:h|hours?)",
+    "replacement": "$1 日 $2 時間後にリセット"
+  },
+  {
+    "regex": "\\b[Rr]esets?\\s+in\\s+(\\d+)\\s*(?:h|hours?)[,\\s]+(\\d+)\\s*(?:m|mins?|minutes?)",
+    "replacement": "$1 時間 $2 分後にリセット"
+  },
+  {
+    "regex": "\\b[Rr]esets?\\s+in\\s+(\\d+)\\s*(?:m|mins?|minutes?)[,\\s]+(\\d+)\\s*(?:s|secs?|seconds?)",
+    "replacement": "$1 分 $2 秒後にリセット"
+  },
+  {
+    "regex": "\\b[Rr]esets?\\s+in\\s+(\\d+)\\s*(?:d|days?)",
+    "replacement": "$1 日後にリセット"
+  },
+  {
+    "regex": "\\b[Rr]esets?\\s+in\\s+(\\d+)\\s*(?:h|hours?)",
+    "replacement": "$1 時間後にリセット"
+  },
+  {
+    "regex": "\\b[Rr]esets?\\s+in\\s+(\\d+)\\s*(?:m|mins?|minutes?)",
+    "replacement": "$1 分後にリセット"
+  },
+  {
+    "regex": "^[Rr]efreshes?\\s+in\\s+(\\d+)\\s*(?:d|days?)[,\\s]+(\\d+)\\s*(?:h|hours?)[,\\s]+(\\d+)\\s*(?:m|mins?|minutes?)[。.]?$",
+    "replacement": "$1 日 $2 時間 $3 分後にリフレッシュ"
+  },
+  {
+    "regex": "^[Rr]efreshes?\\s+in\\s+(\\d+)\\s*(?:d|days?)[,\\s]+(\\d+)\\s*(?:h|hours?)[。.]?$",
+    "replacement": "$1 日 $2 時間後にリフレッシュ"
+  },
+  {
+    "regex": "^[Rr]efreshes?\\s+in\\s+(\\d+)\\s*(?:h|hours?)[,\\s]+(\\d+)\\s*(?:m|mins?|minutes?)[。.]?$",
+    "replacement": "$1 時間 $2 分後にリフレッシュ"
+  },
+  {
+    "regex": "^[Rr]efreshes?\\s+in\\s+(\\d+)\\s*(?:m|mins?|minutes?)[,\\s]+(\\d+)\\s*(?:s|secs?|seconds?)[。.]?$",
+    "replacement": "$1 分 $2 秒後にリフレッシュ"
+  },
+  {
+    "regex": "^[Rr]efreshes?\\s+in\\s+(\\d+)\\s*(?:d|days?)[。.]?$",
+    "replacement": "$1 日後にリフレッシュ"
+  },
+  {
+    "regex": "^[Rr]efreshes?\\s+in\\s+(\\d+)\\s*(?:h|hours?)[。.]?$",
+    "replacement": "$1 時間後にリフレッシュ"
+  },
+  {
+    "regex": "^[Rr]efreshes?\\s+in\\s+(\\d+)\\s*(?:m|mins?|minutes?)[。.]?$",
+    "replacement": "$1 分後にリフレッシュ"
+  },
+  {
+    "regex": "^[Rr]efreshes?\\s+in\\s+(\\d+)\\s*(?:s|secs?|seconds?)[。.]?$",
+    "replacement": "$1 秒後にリフレッシュ"
+  },
+  {
+    "regex": "^[Rr]efreshes?\\s+soon[。.]?$",
+    "replacement": "まもなくリフレッシュ"
+  },
+  {
+    "regex": "^(?:All|全部)\\s+scheduled\\s+tasks\\s+run\\s+as\\s+(.+?)[。.]?$",
+    "replacement": "すべてのスケジュールタスクは $1 で実行されます。"
+  },
+  {
+    "regex": "^scheduled\\s+tasks\\s+run\\s+as\\s+(.+?)[。.]?$",
+    "replacement": "スケジュールタスクは $1 で実行されます。"
+  },
+  {
+    "regex": "^Search\\s+tasks[\\.…]*$",
+    "replacement": "タスクを検索..."
+  },
+  {
+    "regex": "^Search\\s+conversations[\\.…]*$",
+    "replacement": "会話を検索..."
+  },
+  {
+    "regex": "^Enter\\s+scheduled\\s+task\\s+name[\\.…]*$",
+    "replacement": "スケジュールタスク名を入力..."
+  },
+  {
+    "regex": "^Enter\\s+a\\s+prompt\\s+for\\s+the\\s+agent\\s+to\\s+run[\\.…]*$",
+    "replacement": "エージェントが実行するプロンプトを入力..."
+  },
+  {
+    "regex": "\\bProject\\s*\\+\\s*Worktree\\b",
+    "replacement": "プロジェクト + ワークツリー"
+  },
+  {
+    "regex": "^Undo\\s+to\\s+(?:this\\s+point|here)[。.]?$",
+    "replacement": "ここまで元に戻す"
+  },
+  {
+    "regex": "^Failed\\s+to\\s+revalidate\\s+slash\\s+commands:[\\s]*(.*)$",
+    "replacement": "スラッシュコマンドの再検証に失敗しました: $1"
+  },
+  {
+    "regex": "^Failed\\s+to\\s+add\\s+plugin[。.]?\\s*(?:Please\\s+try\\s+again[。.]?)?$",
+    "replacement": "プラグインの追加に失敗しました。もう一度お試しください。"
+  },
+  {
+    "regex": "^(?:All|全部)\\s+scheduled\\s+tasks?\\s+run\\s+as\\s+(.+?)[。.]?$",
+    "replacement": "すべてのスケジュールタスクは $1 で実行されます。"
+  },
+  {
+    "regex": "^(?:All|全部)\\s+plugins?\\s+run\\s+as\\s+(.+?)[。.]?$",
+    "replacement": "すべてのプラグインは $1 で実行されます。"
+  },
+  {
+    "regex": "^(?:All|全部)\\s+automations?\\s+run\\s+as\\s+(.+?)[。.]?$",
+    "replacement": "すべてのオートメーションは $1 で実行されます。"
+  },
+  {
+    "regex": "^Mark\\s+all\\s+(\\d+)\\s+conversations\\s+as\\s+read$",
+    "replacement": "全 $1 件の会話を既読にする"
+  },
+  {
+    "regex": "^Mark\\s+(\\d+)\\s+conversations?\\s+as\\s+read$",
+    "replacement": "$1 件の会話を既読にする"
+  },
+  {
+    "regex": "^Are\\s+you\\s+sure\\s+you\\s+want\\s+to\\s+mark\\s+all\\s+(\\d+)\\s+conversations\\s+as\\s+read\\?\\s+This\\s+action\\s+cannot\\s+be\\s+undone\\.?$",
+    "replacement": "全 $1 件の会話を既読にしてもよろしいですか？この操作は元に戻せません。"
+  },
+  {
+    "regex": "^Are\\s+you\\s+sure\\s+you\\s+want\\s+to\\s+mark\\s+(\\d+)\\s+conversations?\\s+as\\s+read\\?\\s+This\\s+action\\s+cannot\\s+be\\s+undone\\.?$",
+    "replacement": "$1 件の会話を既読にしてもよろしいですか？この操作は元に戻せません。"
+  },
+  {
+    "regex": "\\bWorkspace\\s*\\+\\s*Worktree\\b",
+    "replacement": "ワークスペース + ワークツリー"
+  },
+  {
+    "regex": "^(\\d+)\\s+active\\s+conversations?$",
+    "replacement": "$1 件のアクティブな会話"
+  },
+  {
+    "regex": "^(\\d+)\\s+archived\\s+conversations?$",
+    "replacement": "$1 件のアーカイブ済みの会話"
+  },
+  {
+    "regex": "^Try\\s+(?:远程控制|Remote Control)$",
+    "replacement": "リモートコントロールを試す"
+  },
+  {
+    "regex": "^(\\d+)\\s+tools?\\s+enabled$",
+    "replacement": "$1 個のツールが有効"
+  },
+  {
+    "regex": "^Plugin:\\s*(.*)$",
+    "replacement": "プラグイン: $1"
+  },
+  {
+    "regex": "^This plugin provides a specialized suite of skills for data engineers.*$",
+    "replacement": "このプラグインは、Google Cloud 上で作業するデータエンジニアおよびデータベース担当者向けの専門スキルスイートを提供します。エキスパートアシスタントとして機能し、データベースとの対話、データ分析、データベースワークロードの最適化を容易にします。"
+  },
+  {
+    "regex": "^Build applications with the Gemini Interactions API.*$",
+    "replacement": "Gemini Interactions API および Live API を使用してアプリケーションを構築します（テキスト生成、マルチターン会話、ストリーミング、関数呼び出し、マネージドエージェント、リアルタイムの音声・動画など）。"
+  },
+  {
+    "regex": "^Kick off work on your computer and continue working with your agents from your phone or another device\\.\\s*Turn on (?:远程控制|Remote Control) in app settings\\.?$",
+    "replacement": "コンピューターで作業を開始し、スマートフォンや他のデバイスからエージェントとの作業を続けられます。アプリ設定でリモートコントロールをオンにしてください。"
+  },
+  {
+    "regex": "^Build with (.+) Plugins$",
+    "replacement": "Build with $1 プラグイン"
+  },
+  {
+    "regex": "^Plugins are packaged collections of skills and MCPs to help the Agent in (.+?) work with Google developer products\\.\\s*You can always change your choices in Settings\\.?$",
+    "replacement": "プラグインは、$1 内のエージェントが Google 開発者向け製品と連携するためのスキルと MCP のパッケージコレクションです。設定からいつでも選択を変更できます。"
+  },
+  {
+    "regex": "^Plugins are packaged collections of skills and MCPs to help the Agent work with Google developer products\\.\\s*You can always change your choices in Settings\\.?$",
+    "replacement": "プラグインは、エージェントが Google 開発者向け製品と連携するためのスキルと MCP のパッケージコレクションです。設定からいつでも選択を変更できます。"
+  },
+  {
+    "regex": "^There are currently no Build with (.+) plugins available\\.?$",
+    "replacement": "現在、利用可能な Build with $1 プラグインはありません。"
+  },
+  {
+    "regex": "^Specialized suite of skills for data engineers and database practitioners (?:working )?on Google Cloud\\.?$",
+    "replacement": "Google Cloud 上で作業するデータエンジニアおよびデータベース担当者向けの専門スキルスイートです。"
+  },
+  {
+    "regex": "^(\\d+)\\s+tools?\\s+disabled$",
+    "replacement": "$1 個のツールが無効"
+  },
+  {
+    "regex": "^Disable\\s+(.+)\\s+tool\\s+for\\s+(.+)$",
+    "replacement": "$2 の $1 ツールを無効化"
+  },
+  {
+    "regex": "^Enable\\s+(.+)\\s+tool\\s+for\\s+(.+)$",
+    "replacement": "$2 の $1 ツールを有効化"
+  },
+  {
+    "regex": "^Auth code for (.+)$",
+    "replacement": "$1 の認証コード"
+  },
+  {
+    "regex": "^The (.+) MCP server requires configuration parameters before it can be started\\.?$",
+    "replacement": "$1 MCP サーバーを起動するには、事前に構成パラメータの設定が必要です。"
+  },
+  {
+    "regex": "^See more in (.+)$",
+    "replacement": "$1 で詳細を見る"
+  },
+  {
+    "regex": "^See (\\d+) more$",
+    "replacement": "さらに $1 件表示"
+  },
+  {
+    "regex": "^(?:See less|收起) in (.+)$",
+    "replacement": "$1 で折りたたむ"
+  },
+  {
+    "regex": "^(?:More actions|更多操作) for (.+)$",
+    "replacement": "$1 のその他の操作"
+  },
+  {
+    "regex": "^Failed to enable plugin (.+)$",
+    "replacement": "プラグイン $1 の有効化に失敗しました"
+  },
+  {
+    "regex": "^Failed to update agent:\\s*(.+)$",
+    "replacement": "エージェントの更新に失敗しました: $1"
+  },
+  {
+    "regex": "^Failed to remove agent:\\s*(.+)$",
+    "replacement": "エージェントの削除に失敗しました: $1"
+  },
+  {
+    "regex": "^Failed to remove plugin:\\s*(.+)$",
+    "replacement": "プラグインの削除に失敗しました: $1"
+  },
+  {
+    "regex": "^Failed to toggle plugin:\\s*(.+)$",
+    "replacement": "プラグインの切り替えに失敗しました: $1"
+  },
+  {
+    "regex": "^Error updating agent:\\s*(.+)$",
+    "replacement": "エージェントの更新エラー: $1"
+  },
+  {
+    "regex": "^Failed to write MCP config:\\s*(.+)$",
+    "replacement": "MCP 設定の書き込みに失敗しました: $1"
+  },
+  {
+    "regex": "^Unnamed [Aa]gent (\\d+)$",
+    "replacement": "無題のエージェント $1"
+  },
+  {
+    "regex": "^Unnamed [Ss]kill (\\d+)$",
+    "replacement": "無題のスキル $1"
+  },
+  {
+    "regex": "^UI Extension (\\d+)$",
+    "replacement": "UI 拡張機能 $1"
+  },
+  {
+    "regex": "^Automation (\\d+)$",
+    "replacement": "オートメーション $1"
+  },
+  {
+    "regex": "^Rule (\\d+)$",
+    "replacement": "ルール $1"
+  },
+  {
+    "regex": "^Show (\\d+) breakdowns?$",
+    "replacement": "$1 件の内訳を表示"
+  },
+  {
+    "regex": "^(.+),\\s*setup required$",
+    "replacement": "$1（セットアップが必要）"
+  },
+  {
+    "regex": "^Your\\s+plan's\\s+baseline\\s+quota\\s+will\\s+refresh\\s+on\\s+(.+?)\\.\\s+You\\s+can\\s+upgrade\\s+to\\s+a\\s+Google\\s+AI\\s+Ultra\\s+plan\\s+to\\s+receive\\s+higher\\s+rate\\s+limits[。.]?$",
+    "replacement": "プランの基本クォータは $1 にリフレッシュされます。Google AI Ultra プランにアップグレードすると、より高いレート制限を利用できます。"
+  },
+  {
+    "regex": "^Your\\s+plan's\\s+baseline\\s+quota\\s+will\\s+refresh\\s+on\\s+(.+?)\\.\\s+To\\s+continue\\s+using\\s+this\\s+model\\s+now,\\s*enable\\s+AI\\s+Credit\\s+overages[。.]?$",
+    "replacement": "プランの基本クォータは $1 にリフレッシュされます。今すぐこのモデルを引き続き使用するには、AI クレジットの超過利用を有効にしてください。"
+  },
+  {
+    "regex": "^Your\\s+plan's\\s+baseline\\s+quota\\s+will\\s+refresh\\s+on\\s+([^.。]+)[。.]?$",
+    "replacement": "プランの基本クォータは $1 にリフレッシュされます。"
+  },
+  {
+    "regex": "^(?:Model|Your)\\s+quota\\s+will\\s+refresh\\s+on\\s+([^.。]+)[。.]?$",
+    "replacement": "クォータは $1 にリフレッシュされます。"
+  },
+  {
+    "regex": "^You\\s+need\\s+at\\s+least\\s+(\\d+)\\s+AI\\s+Credits\\s+to\\s+send\\s+messages[。.]?$",
+    "replacement": "メッセージを送信するには、少なくとも $1 AI クレジットが必要です。"
+  },
+  {
+    "regex": "^To\\s+continue\\s+using\\s+this\\s+model\\s+now,\\s*purchase\\s+more\\s+AI\\s+Credits[。.]?$",
+    "replacement": "今すぐこのモデルを引き続き使用するには、AI クレジットを追加購入してください。"
+  },
+  {
+    "regex": "^To\\s+continue\\s+using\\s+this\\s+model\\s+now,\\s*enable\\s+AI\\s+Credit\\s+overages[。.]?$",
+    "replacement": "今すぐこのモデルを引き続き使用するには、AI クレジットの超過利用を有効にしてください。"
+  },
+  {
+    "regex": "^To\\s+continue\\s+using\\s+(.+?)\\s+now,\\s*purchase\\s+more\\s+AI\\s+Credits[。.]?$",
+    "replacement": "今すぐ $1 を引き続き使用するには、AI クレジットを追加購入してください。"
+  },
+  {
+    "regex": "^To\\s+continue\\s+using\\s+(.+?)\\s+now,\\s*enable\\s+AI\\s+Credit\\s+overages[。.]?$",
+    "replacement": "今すぐ $1 を引き続き使用するには、AI クレジットの超過利用を有効にしてください。"
+  },
+  {
+    "regex": "^Available\\s+AI\\s+Credits:\\s*(.+)$",
+    "replacement": "利用可能な AI クレジット: $1"
+  },
+  {
+    "regex": "^Shared\\s+with:\\s*(.+)$",
+    "replacement": "共有先: $1"
+  },
+  {
+    "regex": "^Your\\s+Plan:\\s*(.+)$",
+    "replacement": "現在のプラン: $1"
+  },
+  {
+    "regex": "^(\\d+)\\s+models\\s+selected$",
+    "replacement": "$1 個のモデルを選択中"
+  },
+  {
+    "regex": "^Select\\s+model,\\s*current:\\s*(.+)$",
+    "replacement": "モデルを選択（現在: $1）"
+  },
+  {
+    "regex": "^You have (\\d+) conversations in progress\\. Updating will interrupt them, and they will automatically resume once the update completes\\.$",
+    "replacement": "進行中の会話が $1 件あります。更新すると一時中断されますが、更新の完了後に自動的に再開されます。"
+  },
+  {
+    "regex": "^You have (\\d+) conversations in progress\\. Updating will cancel them and you'll need to manually restart them\\.$",
+    "replacement": "進行中の会話が $1 件あります。更新するとキャンセルされるため、手動で再開する必要があります。"
+  },
+  {
+    "regex": "^Set up (.+)$",
+    "replacement": "$1 をセットアップ"
+  },
+  {
+    "regex": "^Review permissions for (.+)$",
+    "replacement": "$1 の権限を確認"
+  },
+  {
+    "regex": "^(.+) needs a few details from you before it can run\\.$",
+    "replacement": "$1 を実行する前に、いくつかの詳細情報を入力する必要があります。"
+  },
+  {
+    "regex": "^Agents created by (.+) run in a dedicated (?:project|workspace) with its own permissions, which you can change anytime in the (?:project|workspace) settings page\\. On top of those defaults, (.+) requests the access below\\.$",
+    "replacement": "$1 によって作成されたエージェントは、独自の権限を持つ専用のワークスペースで実行されます。権限は設定ページでいつでも変更できます。これらのデフォルト設定に加えて、$2 は以下のアクセス権限を要求しています。"
+  },
+  {
+    "regex": "^Agents created by (.+) run in a dedicated (?:project|workspace) with its own permissions, which you can change anytime in the (?:project|workspace) settings page\\.$",
+    "replacement": "$1 によって作成されたエージェントは、独自の権限を持つ専用のワークスペースで実行されます。権限は設定ページでいつでも変更できます。"
+  },
+  {
+    "regex": "^On top of those defaults, (.+) requests the access below\\.$",
+    "replacement": "これらのデフォルト設定に加えて、$1 は以下のアクセス権限を要求しています。"
+  },
+  {
+    "regex": "^Failed to load skills:\\s*(.+)$",
+    "replacement": "スキルの読み込みに失敗しました: $1"
+  },
+  {
+    "regex": "^Failed to scan skills config file:\\s*(.+)$",
+    "replacement": "スキル設定ファイルのスキャンに失敗しました: $1"
+  },
+  {
+    "regex": "^Failed to load page (\\d+):\\s*(.+)$",
+    "replacement": "$1 ページ目の読み込みに失敗しました: $2"
+  },
+  {
+    "regex": "^Failed to load text layer for page (\\d+):\\s*(.+)$",
+    "replacement": "$1 ページ目のテキストレイヤーの読み込みに失敗しました: $2"
+  },
+  {
+    "regex": "^Text layer render failed:\\s*(.+)$",
+    "replacement": "テキストレイヤーの描画に失敗しました: $1"
+  },
+  {
+    "regex": "^Failed to initialize text layer:\\s*(.+)$",
+    "replacement": "テキストレイヤーの初期化に失敗しました: $1"
+  },
+  {
+    "regex": "^Tool Definition:\\s*(.+)$",
+    "replacement": "ツール定義: $1"
+  },
+  {
+    "regex": "^Invocation:\\s*(.+)$",
+    "replacement": "呼び出し: $1"
+  },
+  {
+    "regex": "^Agent permissions preset selector, current:\\s*(.+)$",
+    "replacement": "エージェント権限プリセットセレクター（現在: $1）"
+  },
+  {
+    "regex": "^([\\d,]+)\\s*\\/\\s*([\\d,]+)\\s*tokens\\s*\\(([\\d.]+%)\\)$",
+    "replacement": "$1 / $2 トークン ($3)"
+  },
+  {
+    "regex": "^\\(([\\d,]+)\\s*tokens\\)\\s*([\\d.]+%)$",
+    "replacement": "($1 トークン) $2"
+  },
+  {
+    "regex": "^\\(([\\d,]+)\\s*tokens\\)$",
+    "replacement": "($1 トークン)"
+  },
+  {
+    "regex": "^Unused capacity:\\s*([\\d,]+)\\s*tokens$",
+    "replacement": "未使用容量: $1 トークン"
+  },
+  {
+    "regex": "^Rules:\\s*([\\d,]+)\\s*tokens$",
+    "replacement": "ルール: $1 トークン"
+  },
+  {
+    "regex": "^Skills:\\s*([\\d,]+)\\s*tokens$",
+    "replacement": "スキル: $1 トークン"
+  },
+  {
+    "regex": "^Subagents:\\s*([\\d,]+)\\s*tokens$",
+    "replacement": "サブエージェント: $1 トークン"
+  },
+  {
+    "regex": "^MCP Tools:\\s*([\\d,]+)\\s*tokens$",
+    "replacement": "MCP ツール: $1 トークン"
+  },
+  {
+    "regex": "^MCP Servers:\\s*([\\d,]+)\\s*tokens$",
+    "replacement": "MCP サーバー: $1 トークン"
+  },
+  {
+    "regex": "^System Prompt:\\s*([\\d,]+)\\s*tokens$",
+    "replacement": "システムプロンプト: $1 トークン"
+  },
+  {
+    "regex": "^Customizations:\\s*([\\d,]+)\\s*tokens$",
+    "replacement": "カスタマイズ: $1 トークン"
+  },
+  {
+    "regex": "^Other Customizations:\\s*([\\d,]+)\\s*tokens$",
+    "replacement": "その他のカスタマイズ: $1 トークン"
+  },
+  {
+    "regex": "^(.+):\\s*([\\d,]+)\\s*tokens$",
+    "replacement": "$1: $2 トークン"
+  },
+  {
+    "regex": "^(\\d+)\\s+demoted$",
+    "replacement": "$1 件が降格"
+  },
+  {
+    "regex": "^(\\d+)\\s+excluded$",
+    "replacement": "$1 件が除外"
+  },
+  {
+    "regex": "^(\\d+)\\s+tools?\\s+excluded$",
+    "replacement": "$1 個のツールが除外"
+  },
+  {
+    "regex": "^(\\d+)\\s+tools$",
+    "replacement": "$1 個のツール"
+  },
+  {
+    "regex": "^Show\\s+(\\d+)\\s+breakdowns?$",
+    "replacement": "$1 件の内訳を表示"
+  },
+  {
+    "regex": "^(\\d+)\\s+rules?\\s+exceeded the rules budget and (?:was|were) demoted from full inline content to a file-path pointer\\.$",
+    "replacement": "$1 件のルールがルール予算を超過したため、完全なインラインコンテンツからファイルパスポインタに降格されました。"
+  },
+  {
+    "regex": "^(\\d+)\\s+items?\\s+in\\s+(.+?)\\s+exceeded the customization budget and (?:was|were) excluded from context\\.$",
+    "replacement": "$2 内の $1 件の項目がカスタマイズ予算を超過したため、コンテキストから除外されました。"
+  },
+  {
+    "regex": "^Exceeded the rules token budget\\. Full rule content \\(([\\d,]+)\\s*tokens\\) was replaced with a lightweight file-path pointer in context\\.$",
+    "replacement": "ルールのトークン予算を超過しました。完全なルール内容（$1 トークン）は、コンテキスト内で軽量のファイルパスポインタに置き換えられました。"
+  },
+  {
+    "regex": "^All tools in this MCP server \\(([\\d,]+)\\s*tokens\\) exceeded the customization budget and were excluded from context\\.$",
+    "replacement": "この MCP サーバー内のすべてのツール（$1 トークン）がカスタマイズ予算を超過したため、コンテキストから除外されました。"
+  },
+  {
+    "regex": "^(\\d+)\\s+tools?\\s+in this MCP server \\(([\\d,]+)\\s*tokens\\) exceeded the customization budget and were excluded from context\\.$",
+    "replacement": "この MCP サーバー内の $1 個のツール（$2 トークン）がカスタマイズ予算を超過したため、コンテキストから除外されました。"
+  },
+  {
+    "regex": "^Exceeded the customization token budget \\(([\\d,]+)\\s*tokens\\) and was excluded from context\\.$",
+    "replacement": "カスタマイズのトークン予算（$1 トークン）を超過したため、コンテキストから除外されました。"
+  },
+  {
+    "regex": "^Worked\\s+for\\s+(\\d+)\\s*d\\s+(\\d+)\\s*h\\s+(\\d+)\\s*m$",
+    "replacement": "作業時間: $1 日 $2 時間 $3 分"
+  },
+  {
+    "regex": "^Stopped\\s+after\\s+(\\d+)\\s*d\\s+(\\d+)\\s*h\\s+(\\d+)\\s*m$",
+    "replacement": "$1 日 $2 時間 $3 分後に停止"
+  },
+  {
+    "regex": "^Send\\s+feedback\\s+as\\s+(.+)$",
+    "replacement": "$1 としてフィードバックを送信"
+  },
+  {
+    "regex": "^Branch\\s+([a-zA-Z0-9_\\-\\.\\/]+)$",
+    "replacement": "ブランチ $1"
+  },
+  {
+    "regex": "^All changes since\\s+(.+)$",
+    "replacement": "$1 以降のすべての変更"
+  },
+  {
+    "regex": "^(\\d+)\\s+commits?\\s+to\\s+push$",
+    "replacement": "$1 件のプッシュ待ちコミット"
+  },
+  {
+    "regex": "^(\\d+)\\s+commits?\\s+to\\s+pull$",
+    "replacement": "$1 件のプル待ちコミット"
+  },
+  {
+    "regex": "^Send\\s+[mM]essage\\s+(Enter|Return|Ctrl\\+Enter|Cmd\\+Enter|↵)$",
+    "replacement": "メッセージを送信 $1"
+  },
+  {
+    "regex": "^Send\\s+[mM]essage\\s+\\((Enter|Return|Ctrl\\+Enter|Cmd\\+Enter|↵)\\)$",
+    "replacement": "メッセージを送信 ($1)"
+  },
+  {
+    "regex": "^Playback speed ([0-9.]+)x$",
+    "replacement": "再生速度 $1x"
+  },
+  {
+    "regex": "^Zoom (\\d+)%, reset to fit$",
+    "replacement": "ズーム $1%、クリックして画面に合わせる"
+  },
+  {
+    "regex": "^Enlarged media:\\s*(.+)$",
+    "replacement": "拡大メディア: $1"
+  },
+  {
+    "regex": "^Fix with Agent:\\s*(.+)$",
+    "replacement": "エージェントで修正: $1"
+  },
+  {
+    "regex": "^Error restarting (.+?):\\s*(.+)$",
+    "replacement": "$1 の再起動エラー: $2"
+  },
+  {
+    "regex": "^Zipping\\s+(.+?)(?:…|\\.\\.\\.)?$",
+    "replacement": "$1 を圧縮中…"
+  },
+  {
+    "regex": "^Could not attach folder \"(.+?)\":\\s*Folder is empty$",
+    "replacement": "フォルダー「$1」を添付できませんでした: フォルダーが空です"
+  },
+  {
+    "regex": "^Could not attach folder \"(.+?)\":\\s*Folder has more than 1000 files$",
+    "replacement": "フォルダー「$1」を添付できませんでした: フォルダー内のファイル数が 1000 件を超えています"
+  },
+  {
+    "regex": "^Could not attach folder \"(.+?)\":\\s*Folder is larger than 20MB$",
+    "replacement": "フォルダー「$1」を添付できませんでした: フォルダーのサイズが 20MB を超えています"
+  },
+  {
+    "regex": "^Could not attach folder \"(.+?)\":\\s*(.+)$",
+    "replacement": "フォルダー「$1」を添付できませんでした: $2"
+  },
+  {
+    "regex": "^Could not open folder:\\s*(.+)$",
+    "replacement": "フォルダーを開けませんでした: $1"
+  },
+  {
+    "regex": "^Search for \"(.+?)\" in the Marketplace$",
+    "replacement": "マーケットプレイスで「$1」を検索"
+  },
+  {
+    "regex": "^No plugins found for \"(.+?)\"\\.$",
+    "replacement": "「$1」に一致するプラグインが見つかりません。"
+  },
+  {
+    "regex": "^(\\d+) matching bundles?$",
+    "replacement": "$1 件の一致するバンドル"
+  },
+  {
+    "regex": "^Get Anything Done with\\s+(.+)$",
+    "replacement": "$1 ですべてをこなす"
+  },
+  {
+    "regex": "^Select\\s+(.+?)\\s+Theme$",
+    "replacement": "$1 テーマを選択"
+  },
+  {
+    "regex": "^(\\d+(?:\\.\\d+)?)%\\s+left$",
+    "replacement": "残り $1%"
+  },
+  {
+    "regex": "^(\\d+)\\s*h\\s+limit$",
+    "replacement": "$1 時間制限"
+  },
+  {
+    "regex": "^(\\d+)\\s*d\\s+limit$",
+    "replacement": "$1 日制限"
+  },
+  {
+    "regex": "^(\\d+)\\s*m\\s+limit$",
+    "replacement": "$1 分制限"
+  },
+  {
+    "regex": "^(\\d+)\\s*s\\s+limit$",
+    "replacement": "$1 秒制限"
+  },
+  {
+    "regex": "^(\\d+)\\s*h\\s+rate\\s+limit$",
+    "replacement": "$1 時間レート制限"
+  },
+  {
+    "regex": "^(\\d+)\\s*d\\s+rate\\s+limit$",
+    "replacement": "$1 日レート制限"
+  },
+  {
+    "regex": "^Hi (.+), what can we get done today\\?$",
+    "replacement": "こんにちは、$1 さん。今日は何を進めましょうか？"
+  },
+  {
+    "regex": "^Hello, (.+)\\.$",
+    "replacement": "こんにちは、$1 さん。"
+  },
+  {
+    "regex": "^Welcome back, (.+)\\. Where should we pick up\\?$",
+    "replacement": "おかえりなさい、$1 さん。どこから再開しますか？"
+  },
+  {
+    "regex": "^Hey (.+), what should we build today\\?$",
+    "replacement": "こんにちは、$1 さん。今日は何を作りましょうか？"
+  },
+  {
+    "regex": "^Good to see you, (.+)\\. What's next\\?$",
+    "replacement": "お会いできてうれしいです、$1 さん。次は何をしますか？"
+  },
+  {
+    "regex": "^Select project, current: (.+)$",
+    "replacement": "プロジェクトを選択（現在: $1）"
+  },
+  {
+    "regex": "^Welcome back, (.+)\\.$",
+    "replacement": "おかえりなさい、$1 さん。"
+  },
+  {
+    "regex": "^Hi (.+)\\.$",
+    "replacement": "こんにちは、$1 さん。"
+  },
+  {
+    "regex": "^Good to see you, (.+)\\.$",
+    "replacement": "お会いできてうれしいです、$1 さん。"
+  },
+  {
+    "regex": "^Voice speed, (\\d+(?:\\.\\d+)?)x$",
+    "replacement": "音声速度: $1 倍"
+  },
+  {
+    "regex": "^Voice mode, (\\d+:\\d{2})$",
+    "replacement": "音声モード、$1"
+  },
+  {
+    "regex": "^Open Voice transcript, (.+)$",
+    "replacement": "音声の文字起こしを開く、$1"
+  },
+  {
+    "regex": "^Yes, allow downloads from (.+) for this run$",
+    "replacement": "はい、今回の実行で $1 からのダウンロードを許可します"
+  },
+  {
+    "regex": "^Yes, allow downloads from (.+) in this conversation$",
+    "replacement": "はい、この会話で $1 からのダウンロードを許可します"
+  },
+  {
+    "regex": "^Yes, always allow downloads from (.+)$",
+    "replacement": "はい、$1 からのダウンロードを常に許可します"
+  },
+  {
+    "regex": "^Proceed to (.+) \\(unsafe\\)$",
+    "replacement": "$1 に進む（安全ではありません）"
+  },
+  {
+    "regex": "^Site data cleared for (.+)\\.$",
+    "replacement": "$1 のサイトデータを消去しました。"
+  },
+  {
+    "regex": "^Could not clear site data for (.+)\\.$",
+    "replacement": "$1 のサイトデータを消去できませんでした。"
+  },
+  {
+    "regex": "^An embedded page at (https?://\\S+) wants to connect to a (USB|HID) device$",
+    "replacement": "$1 の埋め込みページが $2 デバイスへの接続を要求しています"
+  },
+  {
+    "regex": "^An embedded page at (https?://\\S+) wants to connect to a serial port$",
+    "replacement": "$1 の埋め込みページがシリアルポートへの接続を要求しています"
+  },
+  {
+    "regex": "^(https?://\\S+) wants to connect to a (USB|HID) device$",
+    "replacement": "$1 が $2 デバイスへの接続を要求しています"
+  },
+  {
+    "regex": "^(https?://\\S+) wants to connect to a serial port$",
+    "replacement": "$1 がシリアルポートへの接続を要求しています"
+  },
+  {
+    "regex": "^Version (\\d+\\.\\d+\\.\\d+(?:[-+][A-Za-z0-9.-]+)?)$",
+    "replacement": "バージョン $1"
+  },
+  {
+    "regex": "^(\\d+) MCP servers? failed to start$",
+    "replacement": "$1 個の MCP サーバーの起動に失敗しました"
+  }
+]
